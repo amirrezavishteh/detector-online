@@ -1,0 +1,9 @@
+torch
+numpy
+transformers
+peft
+datasets
+trl
+huggingface_hub
+bitsandbytes
+accelerate
